@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self';"
+    />
+    <meta
+      name="description"
+      content="Portfolio numérique de Lauriane — BTS SIO option SLAM — Épreuve E5"
+    />
+    <title>Lauriane — Portfolio BTS SIO SLAM</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation principale fixe -->
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="#accueil" class="logo"
+          >Lauriane<span class="accent">.dev</span></a
+        >
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+          <ul>
+            <li><a href="#presentation">Présentation</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#realisations">Réalisations</a></li>
+            <li><a href="#veille">Veille</a></li>
+            <li><a href="#dossier-e5" class="btn-nav">Dossier E5</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Section Héro / Accueil -->
+      <section id="accueil" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">BTS SIO — Option SLAM • Session 2027</p>
+            <h1>Développeuse web et logiciel en devenir</h1>
+            <p class="hero-subtitle">
+              Support et mise à disposition de services informatiques — Dossier
+              numérique de réalisations professionnelles (Épreuve E5).
+            </p>
+            <div class="hero-actions">
+              <a href="#realisations" class="btn btn-primary"
+                >Découvrir mes réalisations</a
+              >
+              <a href="#dossier-e5" class="btn btn-secondary"
+                >Tableau de synthèse E5</a
+              >
+            </div>
+          </div>
+          <aside class="hero-card" aria-label="Repères clés">
+            <h2>Repères</h2>
+            <ul class="key-points">
+              <li><strong>Formation :</strong> BTS SIO 2e année (SLAM)</li>
+              <li>
+                <strong>Objectif :</strong> Poursuite d'études jusqu'au Bac+5
+                (Mastère)
+              </li>
+              <li>
+                <strong>Spécialités :</strong> PHP POO (MVC), SQL / MySQL,
+                JavaScript, HTML / CSS
+              </li>
+              <li><strong>Gestion de versions :</strong> Git &amp; GitHub</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Section Présentation -->
+      <section id="presentation" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Parcours &amp; Projet</span>
+            <h2>À propos de moi</h2>
+          </div>
+          <div class="about-card">
+            <p>
+              Après un parcours professionnel diversifié où j'ai ressenti le
+              besoin de renouveler davantage mes missions, j'ai choisi de me
+              reconvertir dans le développement informatique. Ce domaine répond
+              pleinement à ma recherche de défis techniques et de problématiques
+              toujours différentes à résoudre.
+            </p>
+            <p>
+              Actuellement en deuxième année de
+              <strong>BTS SIO option SLAM</strong> (Solutions Logicielles et
+              Applications Métiers), je conçois des applications web
+              structurées, de la modélisation des données jusqu'au déploiement.
+            </p>
+            <p>
+              Je maîtrise aussi bien le développement back-end (<strong
+                >PHP orienté objet, architecture MVC</strong
+              >) et la gestion de bases de données relationnelles (<strong
+                >SQL, MySQL, modélisation MERISE</strong
+              >) que la création d'interfaces front-end (<strong
+                >JavaScript, HTML, CSS</strong
+              >). Mon objectif est de poursuivre mon cursus jusqu'au
+              <strong>Bac+5 (Mastère)</strong> afin de consolider mon expertise
+              technique et de relever des projets de plus en plus complexes.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Compétences -->
+      <section id="competences" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Savoir-faire</span>
+            <h2>Compétences techniques et référentiel Bloc 1</h2>
+          </div>
+
+          <div class="skills-grid">
+            <!-- Bloc Compétences techniques -->
+            <article class="card">
+              <h3>Compétences techniques</h3>
+              <ul class="skill-list">
+                <li>
+                  <strong>Développement Back-end :</strong>
+                  <span>PHP orienté objet (POO), architecture MVC, PDO</span>
+                </li>
+                <li>
+                  <strong>Bases de données :</strong>
+                  <span
+                    >SQL, MySQL, modélisation conceptuelle et logique
+                    (MERISE)</span
+                  >
+                </li>
+                <li>
+                  <strong>Développement Front-end :</strong>
+                  <span
+                    >HTML5, CSS3 (Flexbox, Grid, Responsive), JavaScript</span
+                  >
+                </li>
+                <li>
+                  <strong>Outils et environnement :</strong>
+                  <span
+                    >Git, GitHub, WordPress, GLPI, environnement Wamp /
+                    Linux</span
+                  >
+                </li>
+              </ul>
+            </article>
+
+            <!-- Bloc Référentiel E5 -->
+            <article class="card">
+              <h3>Les 6 compétences du Bloc 1 (Épreuve E5)</h3>
+              <ol class="e5-list">
+                <li>Gérer le patrimoine informatique</li>
+                <li>
+                  Répondre aux incidents et aux demandes d'assistance et
+                  d'évolution
+                </li>
+                <li>Développer la présence en ligne de l'organisation</li>
+                <li>Travailler en mode projet</li>
+                <li>
+                  Mettre à disposition des utilisateurs un service informatique
+                </li>
+                <li>Organiser son développement professionnel</li>
+              </ol>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Réalisations -->
+      <section id="realisations" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Épreuve E5</span>
+            <h2>Réalisations professionnelles sélectionnées</h2>
+            <p class="section-intro">
+              Cliquez sur une capture d'écran pour l'afficher en grand format.
+            </p>
+          </div>
+
+          <div class="projects-stack">
+            <!-- Réalisation 1 -->
+            <article class="project-card">
+              <div class="project-header">
+                <div>
+                  <span class="project-meta"
+                    >Réalisation en cours de formation • Juin 2026</span
+                  >
+                  <h3>TP — Catalogue de jeux vidéo en PHP orienté objet</h3>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <figure class="project-media">
+                  <img
+                    src="assets/img/projet_jeux_poo.png"
+                    alt="Interface du catalogue de jeux vidéo GameCatalog développée en PHP orienté objet"
+                    class="zoomable"
+                  />
+                  <figcaption>
+                    Interface principale de l'application GameCatalog (liste
+                    dynamique des jeux et accès connexion/inscription).
+                  </figcaption>
+                </figure>
+
+                <div class="project-details">
+                  <div class="detail-block">
+                    <h4>Contexte et besoin</h4>
+                    <p>
+                      Conception d'une application web permettant de consulter
+                      et d'administrer un catalogue de jeux vidéo avec gestion
+                      des droits entre utilisateurs et administrateurs.
+                    </p>
+                  </div>
+
+                  <div class="detail-block">
+                    <h4>Mission et périmètre</h4>
+                    <p>
+                      Réalisation complète de l'application (architecture
+                      logicielle, base de données, logique métier et interface)
+                      en autonomie dans un délai imparti.
+                    </p>
+                  </div>
+
+                  <div class="detail-block">
+                    <h4>Démarche et choix techniques</h4>
+                    <ul>
+                      <li>
+                        Planification préalable des étapes sur un calendrier
+                        écrit selon un ordre précis des tâches (conception,
+                        données, logique métier, interface, tests).
+                      </li>
+                      <li>
+                        Développement en PHP orienté objet selon une
+                        architecture MVC avec gestionnaires de données (PDO /
+                        MySQL) et gestion des rôles.
+                      </li>
+                      <li>
+                        Suivi d'avancement et analyse des écarts : reprise de
+                        l'interface quelques jours avant l'échéance pour
+                        améliorer la lisibilité.
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="detail-block">
+                    <h4>Résultat et bilan personnel</h4>
+                    <p>
+                      Application fonctionnelle testée sur les différents
+                      scénarios d'usage. Ce projet m'a permis d'appliquer
+                      concrètement la POO et le modèle MVC tout en mesurant
+                      l'importance de réserver une marge dédiée aux finitions
+                      d'interface.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-footer">
+                <span class="badges-label">Compétences E5 mobilisées :</span>
+                <div class="badges">
+                  <span class="badge">Gérer le patrimoine informatique</span>
+                  <span class="badge"
+                    >Répondre aux incidents et demandes d'évolution</span
+                  >
+                  <span class="badge">Développer la présence en ligne</span>
+                  <span class="badge">Travailler en mode projet</span>
+                  <span class="badge"
+                    >Mettre à disposition un service informatique</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Réalisation 2 -->
+            <article class="project-card">
+              <div class="project-header">
+                <div>
+                  <span class="project-meta"
+                    >Réalisation en milieu professionnel (Stage 1re année) •
+                    Février 2026</span
+                  >
+                  <h3>
+                    Modification de sites vitrines WordPress par intégration de
+                    scripts JavaScript
+                  </h3>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-media-group">
+                  <figure class="project-media">
+                    <img
+                      src="assets/img/stage_wordpress_AIG.png"
+                      alt="Pied de page du site Alliances Groupe réorganisé avec les coordonnées et liens directs des entités"
+                      class="zoomable"
+                    />
+                    <figcaption>
+                      Site Alliances Groupe : réorganisation du bloc « Nos
+                      Entités » en pied de page et ajout des liens directs.
+                    </figcaption>
+                  </figure>
+
+                  <figure class="project-media">
+                    <img
+                      src="assets/img/stage_wordpress_PPI.png"
+                      alt="Bannière défilante intégrée en JavaScript sur un site vitrine WordPress"
+                      class="zoomable"
+                    />
+                    <figcaption>
+                      Second site vitrine : intégration d'une bannière défilante
+                      en JavaScript.
+                    </figcaption>
+                  </figure>
+                </div>
+
+                <div class="project-details">
+                  <div class="detail-block">
+                    <h4>Contexte et besoin</h4>
+                    <p>
+                      Lors de mon stage de première année, l'entreprise
+                      souhaitait apporter des évolutions visuelles et
+                      ergonomiques ciblées sur plusieurs pages de ses sites
+                      vitrines sous WordPress.
+                    </p>
+                  </div>
+
+                  <div class="detail-block">
+                    <h4>Mission et périmètre</h4>
+                    <p>
+                      Intervention sur des blocs identifiés (repositionnement
+                      d'adresses, ajout de liens directs vers les sites des
+                      entités, rétablissement de liens de navigation,
+                      réalisation d'une bannière défilante) selon les directives
+                      de mon tuteur (N+1).
+                    </p>
+                  </div>
+
+                  <div class="detail-block">
+                    <h4>Démarche et choix techniques</h4>
+                    <ul>
+                      <li>
+                        Écriture de scripts JavaScript ciblés pour modifier la
+                        disposition et le comportement des blocs concernés sans
+                        alourdir le thème existant.
+                      </li>
+                      <li>
+                        Travail systématique sur des pages brouillons WordPress
+                        non publiées afin d'isoler les tests et de préserver les
+                        sites en production.
+                      </li>
+                      <li>
+                        Vérification du rendu et des liens, validation par le
+                        N+1, puis publication en ligne.
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="detail-block">
+                    <h4>Résultat et bilan personnel</h4>
+                    <p>
+                      Modifications validées et mises en ligne sans régression
+                      sur l'existant. Cette expérience m'a appris à intervenir
+                      proprement sur un environnement en production en
+                      sécurisant chaque étape par des tests en brouillon.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-footer">
+                <span class="badges-label">Compétences E5 mobilisées :</span>
+                <div class="badges">
+                  <span class="badge"
+                    >Répondre aux incidents et demandes d'évolution</span
+                  >
+                  <span class="badge"
+                    >Développer la présence en ligne de l'organisation</span
+                  >
+                  <span class="badge"
+                    >Mettre à disposition un service informatique</span
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Veille technologique -->
+      <section id="veille" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag"
+              >Compétence 6 — Développement professionnel</span
+            >
+            <h2>Veille technologique</h2>
+          </div>
+
+          <div class="veille-intro card">
+            <h3>Méthodologie de veille</h3>
+            <p>
+              Afin de maintenir mes connaissances à jour et d'anticiper les
+              évolutions liées à mes outils de développement (PHP, JavaScript,
+              sécurité applicative et bonnes pratiques web), j'ai mis en place
+              un suivi régulier basé sur des sources primaires et spécialisées
+              vérifiées (CERT-FR, CNIL, GitHub Changelog, Developpez.com, Le
+              Monde Informatique).
+            </p>
+            <p>
+              Chaque période donne lieu à une synthèse datée mettant en évidence
+              les informations utiles à mes projets ainsi que le tri effectué
+              sur les sources écartées.
+            </p>
+          </div>
+
+          <!-- Gabarit prêt pour tes synthèses bimensuelles datées -->
+          <div class="veille-entries">
+            <article class="card veille-entry">
+              <div class="veille-entry-header">
+                <h3>Synthèse de veille n°1</h3>
+                <span class="date-badge">Décembre 2026</span>
+              </div>
+              <div class="veille-grid">
+                <div>
+                  <h4>Informations retenues et impact sur mes projets</h4>
+                  <ul class="veille-list">
+                    <li>
+                      <strong
+                        >Sécurité des applications PHP &amp; formulaires
+                        :</strong
+                      >
+                      rappel des bonnes pratiques de validation côté serveur et
+                      de requêtes préparées PDO (source : documentation
+                      officielle PHP / CERT-FR) —
+                      <em>Application directe dans mes projets MVC.</em>
+                    </li>
+                    <li>
+                      <strong
+                        >Conformité RGPD et mentions légales des sites vitrines
+                        :</strong
+                      >
+                      vérification des informations obligatoires et gestion des
+                      données de contact (source : CNIL) —
+                      <em
+                        >Prise en compte lors de la conception de ce
+                        portfolio.</em
+                      >
+                    </li>
+                    <li>
+                      <strong>Suivi des versions et workflows Git :</strong>
+                      bonnes pratiques de structuration des commits et branches
+                      (source : GitHub Changelog) —
+                      <em>Utilisé pour le versioning de ce portfolio.</em>
+                    </li>
+                  </ul>
+                </div>
+                <div class="discarded-box">
+                  <h4>Information écartée (critère de fiabilité)</h4>
+                  <p>
+                    <strong
+                      >Article non daté de type « Top 10 des outils miracles
+                      pour coder sans effort » :</strong
+                    >
+                    écarté car absence d'auteur identifié, ton promotionnel et
+                    procédure non reproductible techniquement.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Dossier E5 -->
+      <section id="dossier-e5" class="section">
+        <div class="container">
+          <div class="e5-banner">
+            <div>
+              <span class="section-tag">Documents officiels</span>
+              <h2>Dossier numérique E5 &amp; Dépôts</h2>
+              <p>
+                Retrouvez l'ensemble de mes réalisations récapitulées dans mon
+                tableau de synthèse officiel ainsi que mes dépôts de code sur
+                GitHub.
+              </p>
+            </div>
+            <div class="e5-actions">
+              <a
+                href="assets/docs/tableau-synthese-e5.pdf"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consulter le tableau de synthèse (PDF)
+              </a>
+              <a
+                href="https://github.com/LauGenn01"
+                class="btn btn-secondary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Profil GitHub (LauGenn01)
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Contact -->
+      <section id="contact" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Échange</span>
+            <h2>Contact</h2>
+          </div>
+          <div class="card contact-card">
+            <p>
+              Pour échanger autour de mon parcours BTS SIO SLAM, de ma poursuite
+              d'études en Mastère ou d'une opportunité en développement :
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:ton.adresse@exemple.fr" class="btn btn-primary"
+                >Envoyer un e-mail</a
+              >
+              <button
+                type="button"
+                id="copy-email-btn"
+                class="btn btn-secondary"
+                data-email="ton.adresse@exemple.fr"
+              >
+                Copier l'adresse e-mail
+              </button>
+            </div>
+            <p
+              id="copy-feedback"
+              class="feedback-text"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page unique -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <p>
+            &copy; 2026 Lauriane — Portfolio numérique BTS SIO option SLAM
+            (Session 2027).
+          </p>
+          <p class="footer-note">
+            Support réalisé dans le cadre de l'épreuve E5 — Support et mise à
+            disposition de services informatiques. Aucun cookie de suivi ni
+            collecte de données personnelles.
+          </p>
+        </div>
+        <button type="button" id="open-legal-btn" class="footer-legal-btn">
+          Mentions légales &amp; RGPD
+        </button>
+      </div>
+    </footer>
+
+    <!-- Modale Mentions légales & RGPD -->
+    <div
+      id="legal-modal"
+      class="legal-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="legal-title"
+      hidden
+    >
+      <div class="legal-modal__backdrop" data-close-legal></div>
+      <div class="legal-modal__content">
+        <div class="modal-header">
+          <h2 id="legal-title" class="modal-title">
+            Mentions légales et confidentialité
+          </h2>
+          <button
+            type="button"
+            id="close-legal-btn"
+            class="modal-close"
+            aria-label="Fermer la fenêtre"
+          >
+            &times;
+          </button>
+        </div>
+        <div class="modal-body">
+          <p>
+            <strong>Éditeur du site :</strong> Lauriane Gennepy, étudiante en
+            BTS SIO option SLAM. Contact :
+            <a href="mailto:lauriane.gennepy@gmail.com"
+              >lauriane.gennepy@gmail.com</a
+            >.
+          </p>
+          <p>
+            <strong>Hébergement :</strong> GitHub, Inc., 88 Colin P Kelly Jr St,
+            San Francisco, CA 94107, États-Unis (ou l'hébergeur retenu lors de
+            la publication).
+          </p>
+          <p>
+            <strong>Données personnelles et RGPD :</strong> Ce site vitrine ne
+            dépose aucun cookie publicitaire ou de mesure d'audience et ne
+            collecte aucune donnée personnelle via formulaire. Si tu choisis de
+            m'écrire par courriel, l'échange reste dans ta messagerie.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modale d'agrandissement des captures d'écran -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Aperçu agrandi de l'image"
+    >
+      <button
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Fermer l'aperçu"
+      >
+        &times;
+      </button>
+      <img src="" alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
