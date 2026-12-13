@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Veille technologique — Lauriane (BTS SIO SLAM)</title>
+    <link>https://laugenn01.github.io/portfolio/#veille</link>
+    <description>Flux de veille technologique (PHP, sécurité applicative, RGPD et bonnes pratiques de développement).</description>
+    <language>fr</language>
+
+    <item>
+      <title>Sécurité des applications PHP et requêtes préparées PDO</title>
+      <link>https://www.php.net/manual/fr/pdo.prepared-statements.php</link>
+      <pubDate>Fri, 11 Dec 2026 10:00:00 +0100</pubDate>
+      <description>Rappel des bonnes pratiques de validation côté serveur et d'utilisation de requêtes préparées pour prévenir les injections SQL.</description>
+    </item>
+
+    <item>
+      <title>Mentions légales et RGPD sur un site vitrine</title>
+      <link>https://www.cnil.fr/fr/reglement-europeen-protection-donnees</link>
+      <pubDate>Tue, 08 Dec 2026 14:30:00 +0100</pubDate>
+      <description>Vérification des obligations d'information et de la limitation de collecte des données personnelles.</description>
+    </item>
+
+    <item>
+      <title>Organisation des dépôts et suivi des versions avec Git</title>
+      <link>https://git-scm.com/doc</link>
+      <pubDate>Mon, 01 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Structuration des commits et gestion propre des branches sur les projets de formation.</description>
+    </item>
+  </channel>
+</rss>

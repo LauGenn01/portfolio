@@ -129,4 +129,95 @@ document.addEventListener("DOMContentLoaded", () => {
       setLegalModalState(false);
     }
   });
+
+  // 5. Lecture et affichage du flux RSS local (rss.xml)
+  const rssContainer = document.getElementById("rss-feed-list");
+
+  const isSafeUrl = (url) => {
+    try {
+      const parsed = new URL(url, window.location.origin);
+      return parsed.protocol === "https:" || parsed.protocol === "http:";
+    } catch {
+      return false;
+    }
+  };
+
+  if (rssContainer) {
+    fetch("rss.xml")
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error("Flux RSS inaccessible");
+        }
+        return response.text();
+      })
+      .then((xmlText) => {
+        const parser = new DOMParser();
+        const xmlDoc = parser.parseFromString(xmlText, "application/xml");
+        const items = Array.from(xmlDoc.querySelectorAll("channel > item"));
+
+        rssContainer.textContent = "";
+
+        if (items.length === 0) {
+          const emptyMsg = document.createElement("p");
+          emptyMsg.className = "rss-item-desc";
+          emptyMsg.textContent =
+            "Aucun article disponible dans le flux RSS pour le moment.";
+          rssContainer.appendChild(emptyMsg);
+          return;
+        }
+
+        items.forEach((item) => {
+          const title =
+            item.querySelector("title")?.textContent?.trim() || "Sans titre";
+          const link = item.querySelector("link")?.textContent?.trim() || "";
+          const pubDate =
+            item.querySelector("pubDate")?.textContent?.trim() || "";
+          const description =
+            item.querySelector("description")?.textContent?.trim() || "";
+
+          const article = document.createElement("article");
+          article.className = "rss-item";
+
+          const titleEl = document.createElement("h4");
+          titleEl.className = "rss-item-title";
+
+          if (link && isSafeUrl(link)) {
+            const anchor = document.createElement("a");
+            anchor.href = link;
+            anchor.target = "_blank";
+            anchor.rel = "noopener noreferrer";
+            anchor.textContent = title;
+            titleEl.appendChild(anchor);
+          } else {
+            titleEl.textContent = title;
+          }
+
+          article.appendChild(titleEl);
+
+          if (pubDate) {
+            const dateEl = document.createElement("span");
+            dateEl.className = "rss-item-date";
+            dateEl.textContent = pubDate;
+            article.appendChild(dateEl);
+          }
+
+          if (description) {
+            const descEl = document.createElement("p");
+            descEl.className = "rss-item-desc";
+            descEl.textContent = description;
+            article.appendChild(descEl);
+          }
+
+          rssContainer.appendChild(article);
+        });
+      })
+      .catch(() => {
+        rssContainer.textContent = "";
+        const fallback = document.createElement("p");
+        fallback.className = "rss-item-desc";
+        fallback.textContent =
+          "L'affichage dynamique du flux nécessite un serveur local (Live Server) ou une mise en ligne ; le fichier rss.xml reste consultable directement.";
+        rssContainer.appendChild(fallback);
+      });
+  }
 });
